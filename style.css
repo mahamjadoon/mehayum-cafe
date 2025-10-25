@@ -1,0 +1,261 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+   color: #fff;
+  background: url('images/coffee-bg.jpg') no-repeat center center/cover;
+  background-size: cover;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(75, 44, 32, 0.85);
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffcf91;
+}
+
+
+.cafe {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: rgba(0,0,0,0.4);
+}
+
+/* .cafe::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+} */
+
+.cafe-content {
+   background-color: rgba(0,0,0,0.4);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.cafe h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.cafe p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ffcf91;
+  color: #4b2c20;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  /* text-decoration: none; */
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #ffb84d;
+}
+
+.menu {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.menu h2 {
+  font-size: 2.2rem;
+  color: #ffcf91;
+  margin-bottom: 40px;
+}
+
+.menu-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.menu-card {
+  background-color: rgba(255, 250, 242, 0.85);
+  border-radius: 12px;
+  width: 260px;
+  padding: 20px;
+  color: #4b2c20;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* .menu-card h3 {
+  color: #4b2c20;
+  margin-bottom: 8px;
+}
+
+.menu-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.menu-card span {
+  display: inline-block;
+  color: #4b2c20;
+  font-weight: bold;
+  font-size: 1rem;
+} */
+
+.about {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.about h2 {
+  font-size: 2rem;
+  color: #ffcf91;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: rgba(255,255,255,0.15);
+}
+
+.contact h2 {
+  color: #d17908;
+  margin-bottom: 25px;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  background-color: #ffcf91;
+  color: #4b2c20;
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #d18109;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(75, 44, 32, 0.85);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .menu-items {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-card {
+    width: 90%;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(75, 44, 32, 0.95);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 20px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
